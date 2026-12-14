@@ -1,0 +1,16 @@
+# Ferramentas locais (Claude, Impeccable)
+.claude/
+.impeccable/
+
+# Material de trabalho que não vai para o site
+referencias/
+context.txt
+prompts-gemini.md
+assets/kari-bjorn-photography-yJsMOVwazRU-unsplash.jpg
+assets/img/hero-opcoes/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+assets/img/resultados/

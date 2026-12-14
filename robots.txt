@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://camila-da-paixao-mendes.github.io/landing-clinica-aurora/sitemap.xml
